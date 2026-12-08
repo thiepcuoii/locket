@@ -1,0 +1,2 @@
+/dns          /locketdns/index.html   200
+/dns/*        /locketdns/:splat       200

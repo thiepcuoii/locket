@@ -643,6 +643,12 @@ if (ua.includes("Locket")) {
                 ]
             },
             {
+                section: "🎮 Gaming VIP",
+                items: [
+                    { overlay_id: "caption:gaming_vip", source: "remote", caption: { background: { colors: ["#090A1A", "#4B00B5", "#00D4FF"] }, icon: { data: "🎮", type: "emoji" }, max_lines: 1, text: "GAMING VIP", text_color: "#FFFFFF", type: "static_content" } },
+                ]
+            },
+            {
                 section: "🎨 Chứng nhận của Locket",
                 items: [
                     { overlay_id: "caption:locket_cuti", source: "remote", caption: { background: { colors: ["#35B5E8", "#19A1D8"] }, icon: { data: "checkmark.seal.fill", type: "sf_symbol" }, max_lines: 1, text: "Locket xác nhận bạn cutii", text_color: "#FFFFFF", type: "static_content" } },

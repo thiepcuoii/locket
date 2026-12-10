@@ -249,7 +249,7 @@ if (ua.includes("Locket")) {
         rollcall_profile_button: "true",
         rollcall_prompt_export_after_share: "true",
         rollcall_confirm_skip_tagging: "false",
-        rollcall_tap_to_tag_enabled: "false",
+        rollcall_tap_to_tag_enabled: "true",
     });
 
     // ============================================================
